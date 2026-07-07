@@ -1,0 +1,6 @@
+@CosmosProductApi_HostAddress = http://localhost:5298
+
+GET {{CosmosProductApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
